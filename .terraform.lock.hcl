@@ -20,7 +20,6 @@ provider "registry.terraform.io/hashicorp/local" {
     "zh:eedffca70074ae153790fb23c4ace8d1637a60ceba4e3c42c8eaeda7c1f9d10f",
   ]
 }
-<<<<<<< HEAD
 
 provider "registry.terraform.io/hashicorp/random" {
   version = "3.9.1"
@@ -41,5 +40,4 @@ provider "registry.terraform.io/hashicorp/random" {
     "zh:8c2b8c6a7ccdec16b73e2fb9f3700ea097f58c592571e4c5de60c93d2301732c",
   ]
 }
-=======
->>>>>>> 371dbb9e2a03c5bd5d184d27fb792ff7e7ccbbe3
+
