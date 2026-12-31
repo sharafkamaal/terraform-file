@@ -1,4 +1,0 @@
-Company: Kamaalz Technologies
-Department: DevOps
-Employee: Sharaf kamaal
-Technology: AWS and Terraform
